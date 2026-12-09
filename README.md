@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
+  <!-- แบนเนอร์ด้านบน เปลี่ยนชื่อได้ตรงคำว่า text= -->
+  <img src="https://vercel.app" width="100%" />
 
-<!--
-**tanasonr-tm/tanasonr-tm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <!-- ตัวหนังสือวิ่ง -->
+  <img src="https://demolab.com" alt="Typing SVG" />
 
-Here are some ideas to get you started:
+  <br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <!-- ป้าย Badge -->
+  <img src="https://komarev.com" alt="Profile Views" />
+  <img src="https://shields.io" alt="GitHub" />
+
+  <h3>01 / ABOUT ME</h3>
+  <p><b>TANASON</b><br/>
+  Information Technology Student<br/>
+  <i>Curiosity is my source code.</i></p>
+</div>
+
+```yaml
+Name: TANASON
+Role: Information Technology Student
+Field: Software Development
+Interest:
+  - Programming
+  - Web Development
+  - Technology
+Current status: Always Learning
+Future Goal: Software Engineer
