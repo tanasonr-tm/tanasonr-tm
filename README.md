@@ -1,20 +1,13 @@
 <div align="center">
-  <!-- แบนเนอร์สีม่วงด้านบน -->
-  <img src="https://vercel.app" width="100%" />
 
-  <!-- ตัวหนังสือวิ่ง -->
-  <img src="https://demolab.com" alt="Typing SVG" />
+# 👋 สวัสดีครับ, ผมชื่อ Tanason Rodtamai
+**Information Technology Student**  
+*Curiosity is my source code.*
 
-  <br/>
+---
 
-  <!-- ป้าย Badge -->
-  <img src="https://komarev.com" alt="Profile Views" />
-  <img src="https://shields.io" alt="GitHub" />
+### 01 / ABOUT ME
 
-  <h3>01 / ABOUT ME</h3>
-  <p><b>TANASON RODTAMAI</b><br/>
-  Information Technology Student<br/>
-  <i>Curiosity is my source code.</i></p>
 </div>
 
 ```yaml
