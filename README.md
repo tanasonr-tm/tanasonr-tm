@@ -19,4 +19,4 @@ Interest:
   - Web Development
   - Technology
 Current status: Always Learning
-Future Goal: Software Engineer
+Future Goal: คนรวย
