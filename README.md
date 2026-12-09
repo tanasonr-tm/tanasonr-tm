@@ -1,5 +1,5 @@
 <div align="center">
-  <!-- แบนเนอร์ด้านบน เปลี่ยนชื่อได้ตรงคำว่า text= -->
+  <!-- แบนเนอร์สีม่วงด้านบน -->
   <img src="https://vercel.app" width="100%" />
 
   <!-- ตัวหนังสือวิ่ง -->
@@ -12,13 +12,13 @@
   <img src="https://shields.io" alt="GitHub" />
 
   <h3>01 / ABOUT ME</h3>
-  <p><b>TANASON</b><br/>
+  <p><b>TANASON RODTAMAI</b><br/>
   Information Technology Student<br/>
   <i>Curiosity is my source code.</i></p>
 </div>
 
 ```yaml
-Name: TANASON
+Name: TANASON RODTAMAI
 Role: Information Technology Student
 Field: Software Development
 Interest:
